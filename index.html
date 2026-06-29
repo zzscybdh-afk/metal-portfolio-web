@@ -59,7 +59,15 @@
 
       <section class="featured" aria-label="Featured work">
         <figure class="feature-frame" data-reveal>
-          <img src="./assets/webp/page-24.webp" alt="Derivation III copper vessel, 2024" />
+          <button
+            class="preview-image-button feature-image-button"
+            type="button"
+            data-title="Derivation III"
+            data-meta="copper / 2024 / 500 x 650 x 450 mm"
+            aria-label="Open Derivation III"
+          >
+            <img src="./assets/webp/page-24.webp" alt="Derivation III copper vessel, 2024" />
+          </button>
         </figure>
         <div class="feature-text" data-reveal>
           <p class="kicker">Featured Work</p>
@@ -89,16 +97,12 @@
           </div>
           <div data-reveal>
             <h2 id="works-title">A quiet sequence of metal surfaces</h2>
-            <p>
-              Scroll horizontally through representative pages from the PDF portfolio.
-              Each image is treated as an exhibition wall rather than a printed spread.
-            </p>
           </div>
         </div>
 
         <div class="work-track" aria-label="Selected works horizontal gallery">
           <article class="work-panel" data-title="Derivation I" data-meta="copper, silver / 2020 / 120 x 295 x 85 mm">
-            <button class="work-image-button" type="button" aria-label="Open Derivation I">
+            <button class="preview-image-button work-image-button" type="button" aria-label="Open Derivation I">
               <img src="./assets/webp/page-13.webp" alt="Derivation I copper and silver work" />
             </button>
             <div class="caption">
@@ -107,7 +111,7 @@
             </div>
           </article>
           <article class="work-panel" data-title="Derivation II" data-meta="copper, silver / 2021 / 170 x 650 x 180 mm">
-            <button class="work-image-button" type="button" aria-label="Open Derivation II">
+            <button class="preview-image-button work-image-button" type="button" aria-label="Open Derivation II">
               <img src="./assets/webp/page-16.webp" alt="Derivation II copper and silver work" />
             </button>
             <div class="caption">
@@ -116,7 +120,7 @@
             </div>
           </article>
           <article class="work-panel" data-title="Cold Mountain I" data-meta="silver / 2020 / 220 x 300 x 220 mm">
-            <button class="work-image-button" type="button" aria-label="Open Cold Mountain I">
+            <button class="preview-image-button work-image-button" type="button" aria-label="Open Cold Mountain I">
               <img src="./assets/webp/page-17.webp" alt="Cold Mountain I silver work" />
             </button>
             <div class="caption">
@@ -125,7 +129,7 @@
             </div>
           </article>
           <article class="work-panel" data-title="Cold Mountain II and III" data-meta="silver / 2017-2019">
-            <button class="work-image-button" type="button" aria-label="Open Cold Mountain II and III">
+            <button class="preview-image-button work-image-button" type="button" aria-label="Open Cold Mountain II and III">
               <img src="./assets/webp/page-21.webp" alt="Cold Mountain II and III silver works" />
             </button>
             <div class="caption">
@@ -134,7 +138,7 @@
             </div>
           </article>
           <article class="work-panel" data-title="Derivation III" data-meta="copper / 2024 / 500 x 650 x 450 mm">
-            <button class="work-image-button" type="button" aria-label="Open Derivation III">
+            <button class="preview-image-button work-image-button" type="button" aria-label="Open Derivation III">
               <img src="./assets/webp/page-25.webp" alt="Derivation III copper work detail" />
             </button>
             <div class="caption">
@@ -143,7 +147,7 @@
             </div>
           </article>
           <article class="work-panel" data-title="Cold Mountain IV" data-meta="silver / 2025 / 280 x 310 x 280 mm">
-            <button class="work-image-button" type="button" aria-label="Open Cold Mountain IV">
+            <button class="preview-image-button work-image-button" type="button" aria-label="Open Cold Mountain IV">
               <img src="./assets/webp/page-27.webp" alt="Cold Mountain IV silver work" />
             </button>
             <div class="caption">
@@ -152,7 +156,7 @@
             </div>
           </article>
           <article class="work-panel" data-title="Derivation V" data-meta="copper, silver / 2022">
-            <button class="work-image-button" type="button" aria-label="Open Derivation V">
+            <button class="preview-image-button work-image-button" type="button" aria-label="Open Derivation V">
               <img src="./assets/webp/page-31.webp" alt="Derivation V copper and silver work" />
             </button>
             <div class="caption">
@@ -161,7 +165,7 @@
             </div>
           </article>
           <article class="work-panel" data-title="Derivation VI" data-meta="copper, silver / 2022">
-            <button class="work-image-button" type="button" aria-label="Open Derivation VI">
+            <button class="preview-image-button work-image-button" type="button" aria-label="Open Derivation VI">
               <img src="./assets/webp/page-32.webp" alt="Derivation VI copper and silver work" />
             </button>
             <div class="caption">
@@ -176,17 +180,35 @@
         <div class="archive-copy" data-reveal>
           <p class="kicker">Archive</p>
           <h2 id="archive-title">Original portfolio pages</h2>
-          <p>
-            The complete PDF has been translated into a digital viewing layer. This
-            archive keeps the publication rhythm intact for review, application, or
-            future editing.
-          </p>
-          <span class="text-link is-disabled">PDF available on request</span>
         </div>
         <div class="archive-grid" data-reveal>
-          <img src="./assets/webp/page-04.webp" alt="Biography page from the original portfolio" />
-          <img src="./assets/webp/page-35.webp" alt="List of works page from the original portfolio" />
-          <img src="./assets/webp/page-39.webp" alt="Closing page from the original portfolio" />
+          <button
+            class="preview-image-button archive-image-button"
+            type="button"
+            data-title="Biography"
+            data-meta="Original portfolio page"
+            aria-label="Open biography page"
+          >
+            <img src="./assets/webp/page-04.webp" alt="Biography page from the original portfolio" />
+          </button>
+          <button
+            class="preview-image-button archive-image-button"
+            type="button"
+            data-title="List of Works"
+            data-meta="Original portfolio page"
+            aria-label="Open list of works page"
+          >
+            <img src="./assets/webp/page-35.webp" alt="List of works page from the original portfolio" />
+          </button>
+          <button
+            class="preview-image-button archive-image-button"
+            type="button"
+            data-title="Closing Page"
+            data-meta="Original portfolio page"
+            aria-label="Open closing page"
+          >
+            <img src="./assets/webp/page-39.webp" alt="Closing page from the original portfolio" />
+          </button>
         </div>
       </section>
 

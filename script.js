@@ -122,16 +122,16 @@ const lightboxTitle = lightbox?.querySelector("h2");
 const lightboxMeta = lightbox?.querySelector("p");
 const closeButton = lightbox?.querySelector(".lightbox-close");
 
-document.querySelectorAll(".work-panel").forEach((panel) => {
-  const button = panel.querySelector(".work-image-button");
-  const image = panel.querySelector("img");
+document.querySelectorAll(".preview-image-button").forEach((button) => {
+  const image = button.querySelector("img");
+  const panel = button.closest("[data-title], [data-meta]");
 
-  button?.addEventListener("click", () => {
+  button.addEventListener("click", () => {
     if (!lightbox || !lightboxImage || !lightboxTitle || !lightboxMeta || !image) return;
     lightboxImage.src = image.src;
     lightboxImage.alt = image.alt;
-    lightboxTitle.textContent = panel.dataset.title || "";
-    lightboxMeta.textContent = panel.dataset.meta || "";
+    lightboxTitle.textContent = button.dataset.title || panel?.dataset.title || image.alt || "";
+    lightboxMeta.textContent = button.dataset.meta || panel?.dataset.meta || "";
     lightbox.showModal();
   });
 });
